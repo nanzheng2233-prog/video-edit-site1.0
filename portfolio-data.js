@@ -123,6 +123,42 @@ window.PORTFOLIO_DATA = [
     "url": "https://www.bilibili.com/video/BV1uWt26HEgY/"
   },
   {
+    "id": "last-hit",
+    "category": "commercial",
+    "title": "你已跌入我的斩杀！卡牌构筑PVE《最后一击》首曝PV",
+    "desc": "游戏官方 PV · Bilibili",
+    "thumb": "assets/last-hit.jpg",
+    "type": "bilibili",
+    "bvid": "BV1rhsY6tEzK",
+    "url": "https://www.bilibili.com/video/BV1rhsY6tEzK/"
+  },
+  {
+    "id": "manta-eyes-preview",
+    "category": "commercial",
+    "title": "MANTA《EYES ON ME》试听&造型公开",
+    "desc": "预告 · 抖音",
+    "thumb": "assets/manta-7709756404239815033.jpg",
+    "type": "external",
+    "bvid": "",
+    "url": "https://v.douyin.com/uZzWSzJ-LK0/",
+    "videoSrc": "assets/videos/manta-7709756404239815033.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080
+  },
+  {
+    "id": "manta-eyes-teaser",
+    "category": "commercial",
+    "title": "MANTA《EYES ON ME》即将上线",
+    "desc": "预告 · 抖音",
+    "thumb": "assets/manta-7709750019151246970.jpg",
+    "type": "external",
+    "bvid": "",
+    "url": "https://v.douyin.com/y6ezNv56LWI/",
+    "videoSrc": "assets/videos/manta-7709750019151246970.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080
+  },
+  {
     "id": "laser-moments",
     "category": "commercial",
     "title": "虚拟偶像男团 ｜ LASER《于万千瞬间》纵然瞬间万千，你我终会相见",
@@ -544,6 +580,20 @@ window.PORTFOLIO_DATA = [
     "type": "bilibili",
     "bvid": "BV1dcgWzKE6T",
     "url": "https://www.bilibili.com/video/BV1dcgWzKE6T/"
+  },
+  {
+    "id": "showcase-type-3",
+    "category": "showcase",
+    "title": "让AE给你的文字动画上点吸睛技巧3.0版",
+    "desc": "文字动画 · 小红书",
+    "thumb": "assets/showcase-type-3.jpg",
+    "portrait": true,
+    "type": "external",
+    "bvid": "",
+    "url": "https://www.xiaohongshu.com/explore/6ae01982000000001603e46e?source=webshare&xhsshare=pc_web&xsec_token=ABKWLq52GaqSgPFWZ0MwMyUHJ1wkZEkbPdQZAHew5kqto=&xsec_source=pc_share",
+    "videoSrc": "assets/videos/showcase-type-3.mp4",
+    "videoWidth": 720,
+    "videoHeight": 1280
   },
   {
     "id": "showcase-type-2",
