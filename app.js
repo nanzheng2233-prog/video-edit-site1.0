@@ -3,7 +3,7 @@
 
   const allWorks = Array.isArray(window.PORTFOLIO_DATA) ? window.PORTFOLIO_DATA : [];
   const categories = { all: '全部', original: '原创', commercial: '商业', commission: '委托', showreel: 'SHOWREEL', showcase: 'Showcase' };
-  const newIds = ['duplex-lens', 'xuan-ai', 'moshi-moshi'];
+  const newIds = ['duplex-lens', 'noel-snowfall', 'laser-dreamland', 'xuan-ai', 'moshi-moshi'];
   const orderedWorks = [
     ...newIds.map(id => allWorks.find(work => work.id === id)).filter(Boolean),
     ...allWorks.filter(work => !newIds.includes(work.id))
@@ -484,8 +484,20 @@
       const retry = el('button', 'button button-paper', '重新加载');
       retry.type = 'button';
       error.append(el('p', '', '视频加载失败，请重试。'), retry);
-      video.addEventListener('error', () => { error.hidden = false; });
-      retry.addEventListener('click', () => { error.hidden = true; video.load(); video.play().catch(() => {}); });
+      video.addEventListener('error', () => {
+        if (!video.isConnected) return;
+        if (work.videoBackup && video.getAttribute('src') === work.videoSrc) {
+          video.src = work.videoBackup;
+          video.play().catch(() => {});
+          return;
+        }
+        error.hidden = false;
+      });
+      retry.addEventListener('click', () => {
+        error.hidden = true;
+        video.src = work.videoSrc;
+        video.play().catch(() => {});
+      });
       wrap.append(video);
       media.replaceChildren(wrap, error);
       video.play().catch(() => { /* Native controls remain available when autoplay is declined. */ });

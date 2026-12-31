@@ -123,6 +123,30 @@ window.PORTFOLIO_DATA = [
     "url": "https://www.bilibili.com/video/BV1uWt26HEgY/"
   },
   {
+    "id": "noel-snowfall",
+    "category": "commercial",
+    "title": "夜雪颂歌❄️光和社商店2026圣诞企划pv公布",
+    "desc": "圣诞企划 PV · 小红书",
+    "thumb": "assets/noel-snowfall.jpg",
+    "type": "external",
+    "bvid": "",
+    "url": "https://www.xiaohongshu.com/discovery/item/6b1cc68b000000000e003fcf?source=webshare&xhsshare=pc_web&xsec_token=ABh3qvVpFxn43CaJnTGV23Ztlto8d-96xBQl3aYsmWZoE=&xsec_source=pc_share",
+    "videoSrc": "https://sns-bak-v1.xhscdn.com/stream/1/110/259/01eb1cc514203ac001037003a268686ad1_259.mp4",
+    "videoBackup": "https://sns-bak-v6.xhscdn.com/stream/1/110/259/01eb1cc514203ac001037003a268686ad1_259.mp4",
+    "videoWidth": 1280,
+    "videoHeight": 720
+  },
+  {
+    "id": "laser-dreamland",
+    "category": "commercial",
+    "title": "虚拟偶像男团LASER｜夏予扬生日单曲《Dreamland》PV",
+    "desc": "PV · Bilibili",
+    "thumb": "assets/laser-dreamland.jpg",
+    "type": "bilibili",
+    "bvid": "BV1tpUYzjEkK",
+    "url": "https://www.bilibili.com/video/BV1tpUYzjEkK/"
+  },
+  {
     "id": "last-hit",
     "category": "commercial",
     "title": "你已跌入我的斩杀！卡牌构筑PVE《最后一击》首曝PV",
