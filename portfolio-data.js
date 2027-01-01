@@ -346,6 +346,16 @@ window.PORTFOLIO_DATA = [
     "url": "https://www.bilibili.com/video/BV1beZcBwEk1/"
   },
   {
+    "id": "xue-wu-chun-hong",
+    "category": "commission",
+    "title": "【洛天依原创曲】雪舞春红  “雪落整晚脚印长 乡音道安康 对联寄语 字字铿锵”",
+    "desc": "音乐 PV · Bilibili",
+    "thumb": "assets/xue-wu-chun-hong.jpg",
+    "type": "bilibili",
+    "bvid": "BV1no2bzSEAp",
+    "url": "https://www.bilibili.com/video/BV1no2bzSEAp/"
+  },
+  {
     "id": "feng-lai-yu",
     "category": "commission",
     "title": "【洛天依原创】风来屿——“即使无人见证这奇迹”【2026虚拟歌手夏浪派对单品/与海】【bilibilionly】",

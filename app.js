@@ -3,7 +3,7 @@
 
   const allWorks = Array.isArray(window.PORTFOLIO_DATA) ? window.PORTFOLIO_DATA : [];
   const categories = { all: '全部', original: '原创', commercial: '商业', commission: '委托', showreel: 'SHOWREEL', showcase: 'Showcase' };
-  const newIds = ['duplex-lens', 'noel-snowfall', 'laser-dreamland', 'xuan-ai', 'moshi-moshi'];
+  const newIds = ['duplex-lens', 'noel-snowfall', 'laser-dreamland', 'xue-wu-chun-hong', 'xuan-ai', 'moshi-moshi'];
   const orderedWorks = [
     ...newIds.map(id => allWorks.find(work => work.id === id)).filter(Boolean),
     ...allWorks.filter(work => !newIds.includes(work.id))
